@@ -1,6 +1,6 @@
 # 📚 Tienda de Libros — Examen de Bases de Datos
 
-> Diseño de una base de datos para una tienda de libros que gestiona \\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\*inventario, ventas y clientes\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\*, partiendo de una tabla única y normalizándola hasta la \\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\*Tercera Forma Normal (3FN)\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\*.
+Diseño de una base de datos para una tienda de libros que gestiona inventario, ventas y clientes, partiendo de una tabla única y normalizándola hasta la *Tercera Forma Normal (3FN)
 
 \---
 
