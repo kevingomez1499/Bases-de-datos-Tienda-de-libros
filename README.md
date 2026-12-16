@@ -12,7 +12,7 @@
 |**Resultado**|9 tablas en 3FN, sin datos repetidos|
 |**Normalización**|1FN → 2FN → 3FN, hecha paso a paso en Excel (4 hojas)|
 |**Diagramas**|Conceptual E-R y UML E-R, hechos en [diagrams.net](https://app.diagrams.net/)|
-|**Documentación**|Resumen en este README y versión completa en [`Documentacion/Documento\\\\\\\\\\\\\\\_Detallado.md`](Documentacion/Documento_Detallado.md)|
+
 
 **Entidades del modelo final:** AUTOR · EDITORIAL · CATEGORIA · CLIENTE · METODO\_PAGO · LIBRO · LIBRO\_AUTOR · VENTA · DETALLE\_VENTA
 
